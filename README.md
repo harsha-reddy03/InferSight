@@ -10,6 +10,7 @@ A comprehensive deepfake detection and steganography analysis platform that help
 - **Real-time Processing**: Fast analysis with progress tracking
 - **Multiple File Formats**: Support for various image and video formats
 
+
 ## Project Structure
 
 ```
